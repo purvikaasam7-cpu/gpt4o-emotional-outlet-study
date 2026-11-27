@@ -47,7 +47,7 @@ The second-coder file is included in this repository.
 - `Prompts and Responses (raw) - Sheet1.pdf`  
   Complete prompt and GPT-4o response corpus.
 
-- `coding_workbook - AI codes.pdf`  
+- `coding_workbook - Final codes.pdf`  
   Final response-level coding dataset.
 
 - `rulebook - rules.pdf`  
